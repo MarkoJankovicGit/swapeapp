@@ -1,0 +1,7 @@
+A character sheet for a minimal iOS app mascot named Mark, on a perfectly flat, plain, uniform off-white background (#F7F6F1). No text, no labels, no borders, no grid lines, no shadows.
+
+Mark is a living yellow highlighter stroke: a short horizontal blob of yellow marker ink (#FFE25A) with slightly uneven, hand-drawn edges, like one swipe of a highlighter pen. He has two small black ink dots for eyes, close together near the middle. His thin arms and legs are drawn with a blue ballpoint pen (#2C46B0), single simple lines with small round dots for hands and short flat lines for feet. Flat 2D, hand-drawn, minimal, charming, premium, like a doodle in the margin of a good book. Never 3D, no gloss, no gradient, no outline around the yellow body, no mouth unless the pose needs it.
+
+Arrange exactly 8 poses in a 4 x 2 grid, evenly spaced, each pose centered in its own cell with generous empty space around it, all at the same scale:
+Row 1: (1) waving hello with one arm up and three small motion ticks; (2) pointing to the right with one straight arm; (3) running to the right, leaving a short yellow highlighter trail behind; (4) scratching his head with a small blue question mark above.
+Row 2: (5) holding a small blue-outlined calendar showing the number 7; (6) holding a small white card with a blue crescent moon on it; (7) drawing a blue pen circle in the air, happy closed eyes like two small arcs; (8) resting, lying flat like a plain highlighter stroke with closed eyes and a small blue "z z".
